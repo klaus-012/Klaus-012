@@ -120,6 +120,15 @@ export const analyticsRouter = router({
 
 ---
 
+## `>_ FEATURED PROJECTS`
+
+| Project | What it does |
+|:---|:---|
+| [**Automata**](https://github.com/klaus-012/automata) | Daily n8n workflow that checks versions, runs security audits, flags failed executions and backs up workflows to GitHub, in one Telegram report |
+| [**Essay Writers Site**](https://github.com/klaus-012/essay-writers-site) | Marketing site for an essay writing service, deployed on Vercel |
+
+---
+
 ## `>_ NETWORK STATUS: LISTENING`
 
 <div align="center">
@@ -127,7 +136,7 @@ export const analyticsRouter = router({
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&duration=2000&pause=800&color=00FF41&center=true&vCenter=true&width=480&lines=...WAITING+FOR+PING...;...CONNECTION+STABLE...;...READY+FOR+DEPLOYMENT." alt="status" />
 
 [![Collaborate](https://img.shields.io/badge/AVAILABLE_FOR_COLLABORATION-0d1117?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/Klaus-012)
-[![Portfolio](https://img.shields.io/badge/INTERFACE-0d1117?style=for-the-badge&logo=vercel&logoColor=00FF41)](https://klaus-012.github.io/Klaus-012/)
+[![Portfolio](https://img.shields.io/badge/INTERFACE-0d1117?style=for-the-badge&logo=vercel&logoColor=00FF41)](https://klaus-012.github.io/)
 
 ```
 ────────────────────────────────────────────────────────
