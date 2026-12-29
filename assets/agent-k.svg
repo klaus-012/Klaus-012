@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Agent K, a chrome cyborg head with one glowing green eye">
+  <title>Agent K</title>
+  <defs>
+    <radialGradient id="bg" cx="55%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#16303a"/><stop offset=".55" stop-color="#0a141a"/><stop offset="1" stop-color="#030507"/>
+    </radialGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d1014"/><stop offset=".12" stop-color="#3a424b"/><stop offset=".3" stop-color="#9aa6b1"/>
+      <stop offset=".42" stop-color="#e9eef2"/><stop offset=".5" stop-color="#b7c1ca"/><stop offset=".66" stop-color="#59626c"/>
+      <stop offset=".82" stop-color="#8b98a4"/><stop offset=".93" stop-color="#2b3138"/><stop offset="1" stop-color="#0b0d10"/>
+    </linearGradient>
+    <linearGradient id="vshade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".75" stop-color="#000" stop-opacity=".25"/><stop offset="1" stop-color="#000" stop-opacity=".7"/>
+    </linearGradient>
+    <linearGradient id="carbon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2026"/><stop offset=".5" stop-color="#2c333b"/><stop offset="1" stop-color="#0c0f12"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset=".82" stop-color="#38e8ff" stop-opacity="0"/><stop offset="1" stop-color="#38e8ff" stop-opacity=".45"/>
+    </linearGradient>
+    <radialGradient id="socket" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#000"/><stop offset=".7" stop-color="#05080a"/><stop offset="1" stop-color="#3a434c"/>
+    </radialGradient>
+    <radialGradient id="iris" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#f2fff5"/><stop offset=".18" stop-color="#9dffb8"/><stop offset=".4" stop-color="#00ff41"/>
+      <stop offset=".75" stop-color="#007a20"/><stop offset="1" stop-color="#002508"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#00ff41" stop-opacity=".75"/><stop offset="1" stop-color="#00ff41" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lensL" cx="40%" cy="35%" r="65%">
+      <stop offset="0" stop-color="#5a1010"/><stop offset=".5" stop-color="#1a0405"/><stop offset="1" stop-color="#000"/>
+    </radialGradient>
+    <filter id="metal" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency=".9 .04" numOctaves="2" seed="7" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0" result="g"/>
+      <feComponentTransfer in="g" result="gs"><feFuncA type="linear" slope=".18"/></feComponentTransfer>
+      <feComposite in="gs" in2="SourceGraphic" operator="in" result="tex"/>
+      <feTurbulence type="fractalNoise" baseFrequency=".02" numOctaves="3" seed="3" result="bump"/>
+      <feSpecularLighting in="bump" surfaceScale="3" specularConstant=".9" specularExponent="22" lighting-color="#dff6ff" result="spec">
+        <fePointLight x="290" y="40" z="260"/>
+      </feSpecularLighting>
+      <feComposite in="spec" in2="SourceGraphic" operator="in" result="specIn"/>
+      <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="tex"/><feMergeNode in="specIn"/></feMerge>
+    </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="blur2"><feGaussianBlur stdDeviation="2"/></filter>
+    <clipPath id="head"><path d="M200 66C264 66 302 112 302 182C302 226 294 258 284 283C273 311 253 335 233 353C221 364 211 373 200 373C189 373 179 364 167 353C147 335 127 311 116 283C106 258 98 226 98 182C98 112 136 66 200 66Z"/></clipPath>
+    <style>
+      .pulse{animation:p 2.6s ease-in-out infinite}
+      .scan{animation:s 4.5s linear infinite}
+      .led{animation:l 1.4s steps(1) infinite}
+      @keyframes p{50%{opacity:.55}}
+      @keyframes s{from{transform:translateY(-40px)}to{transform:translateY(420px)}}
+      @keyframes l{50%{opacity:.2}}
+      @media (prefers-reduced-motion:reduce){.pulse,.scan,.led{animation:none}}
+    </style>
+  </defs>
+
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <g opacity=".12" stroke="#38e8ff" stroke-width=".6">
+    <path d="M0 120H400M0 240H400M0 360H400M80 0V500M320 0V500"/>
+  </g>
+
+  <!-- shoulders -->
+  <path d="M20 500C24 452 70 420 132 410L170 402H230L268 410C330 420 376 452 380 500Z" fill="url(#chrome)" filter="url(#metal)"/>
+  <path d="M20 500C24 452 70 420 132 410L170 402H230L268 410C330 420 376 452 380 500Z" fill="url(#vshade)"/>
+  <path d="M62 460C90 440 120 432 150 430M338 460C310 440 280 432 250 430" stroke="#0b0e11" stroke-width="3" fill="none"/>
+  <rect x="268" y="452" width="62" height="20" rx="3" fill="#0b0f13" stroke="#3a434c"/>
+  <text x="299" y="466" text-anchor="middle" font-family="monospace" font-size="11" fill="#00ff41" letter-spacing="2">K-012</text>
+
+  <!-- neck + cables -->
+  <rect x="160" y="340" width="80" height="78" fill="url(#carbon)"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M172 344C168 372 160 392 146 414" stroke="#101418" stroke-width="10"/>
+    <path d="M172 344C168 372 160 392 146 414" stroke="#3b4550" stroke-width="3"/>
+    <path d="M228 344C232 372 240 392 254 414" stroke="#101418" stroke-width="10"/>
+    <path d="M228 344C232 372 240 392 254 414" stroke="#3b4550" stroke-width="3"/>
+    <path d="M190 350C188 380 186 398 182 416" stroke="#0a0d10" stroke-width="7"/>
+    <path d="M190 350C188 380 186 398 182 416" stroke="#38e8ff" stroke-width="1.4" opacity=".7"/>
+    <path d="M210 350C212 380 214 398 218 416" stroke="#0a0d10" stroke-width="7"/>
+    <path d="M210 350C212 380 214 398 218 416" stroke="#00ff41" stroke-width="1.4" opacity=".7" class="pulse"/>
+  </g>
+  <g fill="url(#chrome)" opacity=".9">
+    <rect x="176" y="364" width="48" height="6" rx="3"/><rect x="174" y="380" width="52" height="6" rx="3"/><rect x="172" y="396" width="56" height="6" rx="3"/>
+  </g>
+
+  <!-- ear modules -->
+  <g>
+    <rect x="82" y="168" width="26" height="70" rx="11" fill="url(#chrome)" filter="url(#metal)"/>
+    <rect x="292" y="168" width="26" height="70" rx="11" fill="url(#chrome)" filter="url(#metal)"/>
+    <rect x="300" y="186" width="10" height="34" rx="5" fill="#05080a"/>
+    <circle cx="305" cy="196" r="2.5" fill="#00ff41" class="led"/>
+    <circle cx="305" cy="210" r="2.5" fill="#38e8ff"/>
+    <rect x="90" y="186" width="10" height="34" rx="5" fill="#05080a"/>
+  </g>
+
+  <!-- head -->
+  <g>
+    <path d="M200 66C264 66 302 112 302 182C302 226 294 258 284 283C273 311 253 335 233 353C221 364 211 373 200 373C189 373 179 364 167 353C147 335 127 311 116 283C106 258 98 226 98 182C98 112 136 66 200 66Z" fill="url(#chrome)" filter="url(#metal)"/>
+    <g clip-path="url(#head)">
+      <rect x="90" y="60" width="220" height="320" fill="url(#vshade)"/>
+      <rect x="90" y="60" width="220" height="320" fill="url(#rim)"/>
+      <!-- forehead plate seam and vents -->
+      <path d="M128 150C160 132 240 132 272 150" stroke="#0a0d10" stroke-width="2.5" fill="none"/>
+      <path d="M132 153C162 136 238 136 268 153" stroke="#e9eef2" stroke-width=".8" opacity=".5" fill="none"/>
+      <path d="M200 70V134" stroke="#0a0d10" stroke-width="2"/>
+      <path d="M201.5 70V134" stroke="#fff" stroke-width=".7" opacity=".4"/>
+      <g stroke="#0a0d10" stroke-width="2.4" stroke-linecap="round"><path d="M172 104h12M172 112h12M172 120h12M216 104h12M216 112h12M216 120h12"/></g>
+      <!-- brow ridge shadow -->
+      <path d="M118 188C140 172 180 172 196 186C204 186 220 172 260 172C276 174 284 182 284 188C262 182 236 184 210 196H190C164 184 138 182 118 188Z" fill="#000" opacity=".45" filter="url(#blur2)"/>
+      <!-- cheek seams -->
+      <path d="M118 238C140 250 160 268 170 300M282 238C260 250 240 268 230 300" stroke="#0a0d10" stroke-width="2.5" fill="none"/>
+      <path d="M120 236C142 248 162 266 172 298M280 236C258 248 238 266 228 298" stroke="#fff" stroke-width=".7" opacity=".35" fill="none"/>
+      <!-- exposed circuitry on right cheek -->
+      <path d="M238 246L272 242L276 276L248 290Z" fill="#020604" stroke="#0a0d10" stroke-width="2"/>
+      <g stroke="#00ff41" stroke-width="1.1" fill="none" class="pulse">
+        <path d="M244 254h14v10h10M246 270h8v8h12M258 250v-4M262 282l8-4"/>
+      </g>
+      <g fill="#00ff41" class="pulse"><circle cx="258" cy="254" r="1.6"/><circle cx="268" cy="264" r="1.6"/><circle cx="254" cy="278" r="1.6"/></g>
+      <!-- nose ridge -->
+      <path d="M200 196C196 222 192 246 186 262C194 268 206 268 214 262C208 246 204 222 200 196Z" fill="#000" opacity=".22"/>
+      <path d="M202 198C205 224 208 246 213 260" stroke="#fff" stroke-width="1.6" opacity=".55" fill="none"/>
+      <path d="M188 266c6 3 18 3 24 0" stroke="#0a0d10" stroke-width="2" fill="none"/>
+      <!-- mouth grill -->
+      <rect x="168" y="298" width="64" height="16" rx="8" fill="#05080a"/>
+      <g stroke="#3a434c" stroke-width="2"><path d="M178 300v12M186 300v12M194 300v12M202 300v12M210 300v12M218 300v12M226 300v12"/></g>
+      <path d="M170 318c10 4 50 4 60 0" stroke="#fff" stroke-width=".8" opacity=".35" fill="none"/>
+      <!-- chin plate -->
+      <path d="M176 336C186 346 214 346 224 336" stroke="#0a0d10" stroke-width="2" fill="none"/>
+      <!-- scan line -->
+      <rect class="scan" x="90" y="0" width="220" height="14" fill="#38e8ff" opacity=".12"/>
+    </g>
+
+    <!-- eye sockets -->
+    <ellipse cx="160" cy="206" rx="31" ry="18" fill="url(#socket)"/>
+    <ellipse cx="240" cy="206" rx="31" ry="18" fill="url(#socket)"/>
+    <!-- left lens: dormant, red LED -->
+    <ellipse cx="160" cy="207" rx="19" ry="12" fill="url(#lensL)"/>
+    <circle cx="164" cy="208" r="3" fill="#ff2a2a" class="led"/>
+    <ellipse cx="153" cy="202" rx="6" ry="3" fill="#fff" opacity=".25"/>
+    <!-- right eye: active, green -->
+    <circle cx="240" cy="207" r="34" fill="url(#glow)" class="pulse"/>
+    <circle cx="240" cy="207" r="13" fill="url(#iris)"/>
+    <circle cx="240" cy="207" r="13" fill="none" stroke="#002508" stroke-width="1.2"/>
+    <circle cx="240" cy="207" r="8.5" fill="none" stroke="#00ff41" stroke-width=".8" stroke-dasharray="2 2"/>
+    <circle cx="240" cy="207" r="3.4" fill="#001a06"/>
+    <ellipse cx="235" cy="202" rx="3.5" ry="2" fill="#fff" opacity=".8"/>
+    <path d="M272 207H330" stroke="#00ff41" stroke-width=".8" opacity=".5"/>
+    <text x="332" y="204" font-family="monospace" font-size="8" fill="#00ff41" opacity=".7">TARGET: REPO</text>
+    <text x="332" y="214" font-family="monospace" font-size="8" fill="#00ff41" opacity=".7">MATCH 98%</text>
+  </g>
+</svg>
