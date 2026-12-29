@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/agent-k.svg" width="300" alt="Agent K, a gunmetal cyborg skull with glowing green eyes" />
+<img src="assets/agent-k.svg" width="300" alt="Agent K, a battle-worn gunmetal cyborg skull with one glowing green eye, in a black hoodie with headphones, holding a human face mask aside" />
 
 # AGENT K
 
