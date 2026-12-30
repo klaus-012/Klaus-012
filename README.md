@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/agent-k.jpg" width="300" alt="Placeholder for the Agent K portrait" />
+<img src="assets/agent-k.jpg" width="300" alt="Agent K, a dark silhouette with one glowing green eye and circuit lines" />
 
 # AGENT K
 
